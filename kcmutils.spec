@@ -29,6 +29,7 @@ BuildRequires: cmake(KF5XmlGui)
 BuildRequires: cmake(KF5Declarative)
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 # For QCH format docs
 BuildRequires: doxygen
 BuildRequires: qt5-assistant
